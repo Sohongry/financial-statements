@@ -11,7 +11,7 @@ function Home() {
     <p className="mt-6 text-lg text-ink-soft max-w-2xl">
   Kissena Baked Goods is a bakery in{" "}
   <a 
-  href="https://en.wikipedia.org/wiki/Astoria,_Queens"
+  href="https://db-sales-drab.vercel.app"
   target="_blank" rel="noopener noreferrer" className="text-brand underline hover:text-ink">
   Astoria, Queens, New York
   </a>
